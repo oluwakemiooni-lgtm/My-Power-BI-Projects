@@ -65,6 +65,7 @@ Used a mix of visuals to keep things simple and clear:
 - **Line Charts** → Tracking trends over time  
 - **Pie Charts** → Showing proportions (like segment distribution)  
 - **Maps** → Visualising performance by country  
+<img width="375" height="214" alt="image" src="https://github.com/user-attachments/assets/35f6402f-3404-4af2-8a39-0e17c4b05900" />
 
 ---
 
