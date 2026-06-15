@@ -1,68 +1,70 @@
 # My-Power-BI-Projects
-# 📊 Power BI Retail & Sales Dashboard Project
+# 📊 Power BI Financial Sales Dashboard Project
 
-Alright, welcome to my **Power BI project** from my Data Technician Bootcamp 👋  
+Welcome to my **Power BI project** from my Data Technician Bootcamp 👋  
 
-This one’s all about taking proper messy sales data and turning it into something clear, interactive, and (hopefully!) a bit fun to explore. Because let’s face it… nobody enjoys staring at endless Excel rows 😅  
+This project is all about taking a **financial sales dataset** (full of numbers, profits, and a bit of confusion 😅) and turning it into something clear, interactive, and actually useful.  
 
 ---
 
 ## 🚀 Project Overview  
 
-For this project, I worked with a **retail and sales dataset** covering:  
-- Different countries (like the UK’s cousins 🇨🇦🇫🇷🇩🇪🇲🇽🇺🇸)  
-- Products and customer segments  
-- Sales, discounts, and profit  
+In this project, I worked with a dataset covering:  
 
-The aim?  
-👉 Clean it up  
+- Sales, profit, and costs  
+- Discounts and pricing  
+- Different countries, products, and customer segments  
+- Time-based data (months and years)  
+
+The goal was simple:  
+👉 Clean the data  
 👉 Build interactive reports  
-👉 Tell a story with the data  
-
-Not just “here’s the numbers”… but *what do they actually mean?*  
+👉 Turn numbers into a story people can understand  
 
 ---
 
-## 🛠️ Skills I Used (and survived 😄)  
+## 🛠️ Skills I Used (and improved along the way)  
 
 ### 🔄 Data Cleaning & Transformation (Power Query)  
-This is where the real work happens:  
+This is where all the messy stuff got sorted out:
 
-- Cleaned and tidied messy data (missing bits, odd formats, all that fun stuff)  
-- Transformed columns into something usable  
-- Sorted out data types and structure  
-- Got everything ready for proper analysis  
+- Cleaned and organised raw financial data  
+- Fixed formatting issues and handled missing values  
+- Changed data types to make everything consistent  
+- Prepared the dataset for proper analysis  
 
-Basically… turning chaos into order 👍  
+Basically… turning data from “what is this?” into “oh, that makes sense” 👍  
 
 ---
 
-### 🧮 DAX (the brain stretch bit)  
-Not going to lie, DAX had me thinking twice 😅 but it’s worth it:  
+### 🧮 DAX (the thinking cap bit)  
+This part took a bit of practice, but it’s where the magic happens:  
 
-- Built **calculated columns** to add extra insights  
-- Created **measures** like total sales, profit, and trends  
-- Made dashboards respond properly to filters and selections  
+- Created **calculated columns** to break down financial metrics  
+- Built **measures** for key values like total sales, profit, and discounts  
+- Made reports dynamic so they update with filters  
 
 ---
 
 ### 🎛️ Interactive Reports  
-This is where it starts to feel proper cool:  
+This is where things get interesting:
 
-- Added **slicers and filters** so users can click around and explore  
-- Let people break data down by country, product, or time  
-- Made everything update instantly (no refreshing needed 🙌)  
+- Added **slicers and filters** to explore the data easily  
+- Allowed users to look at results by country, product, or segment  
+- Made everything update instantly based on selections  
+
+No more static charts — proper interactive dashboards ✅  
 
 ---
 
 ### 📊 Visualisations Used  
 
-I used a mix of charts to keep things clear and not boring:
+Used a mix of visuals to keep things simple and clear:
 
-- **Bar Charts** → Comparing products and sales performance  
-- **Line Charts** → Spotting trends over time  
-- **Pie Charts** → Showing proportions (nice and simple)  
-- **Maps** → Seeing where sales are happening  
+- **Bar Charts** → Comparing sales and profit across products or regions  
+- **Line Charts** → Tracking trends over time  
+- **Pie Charts** → Showing proportions (like segment distribution)  
+- **Maps** → Visualising performance by country  
 
 ---
 
@@ -70,34 +72,33 @@ I used a mix of charts to keep things clear and not boring:
 
 - Sales and profit across countries and segments  
 - Impact of discounts on overall performance  
-- Product comparisons (what’s doing well and what’s not)  
-- Trends over months and years  
+- Comparison of different products  
+- Trends across months and years  
 
-All built from a dataset with key metrics like **Sales, Profit, Discounts, and Units Sold** 【1-d6d55b】  
-<img width="375" height="214" alt="image" src="https://github.com/user-attachments/assets/3f4131f9-3b19-42f6-851b-54052b4b87a3" />
+The dataset includes key financial metrics like **Gross Sales, Discounts, Sales, COGS, and Profit**, allowing proper performance analysis   
 
 ---
 
-## 🧠 Data Storytelling (the important bit!)  
+## 🧠 Data Storytelling (the main goal!)  
 
-This project really made one thing clear…  
+This project really helped me understand that:  
 
-👉 It’s not just about charts – it’s about telling a story  
+👉 It’s not just about numbers — it’s about what they *mean*  
 
-- Highlighting trends people can actually understand  
-- Making insights obvious (not hidden away)  
-- Helping someone answer questions quickly  
-- Turning numbers into something useful  
+- Spotting trends and patterns  
+- Highlighting what’s doing well (and what’s not)  
+- Making insights quick and easy to understand  
+- Helping decision-making without digging through spreadsheets  
 
 ---
 
 ## 🌟 What I Learnt  
 
-- Clean data makes life easier ✅  
-- DAX is tricky at first (but quite powerful once it clicks)  
-- Good visuals = better understanding  
-- Interactivity makes dashboards way more useful  
-- And honestly… simple dashboards are the best dashboards  
+- Clean data makes everything easier ✅  
+- Financial data can tell a proper story when visualised well  
+- DAX is tricky at first but very useful  
+- Interactive reports are way more helpful than static ones  
+- And simple dashboards are often the best dashboards  
 
 ---
 
@@ -107,4 +108,4 @@ This project really made one thing clear…
 
 ---
 
-Cheers for taking a look at my project! 😊  
+Thanks for having a look — hope it makes data feel a bit less scary! 😊  
