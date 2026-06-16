@@ -105,7 +105,7 @@ This project really helped me understand that:
 
 ## 📎 Links  
 
-- 🔗 Power BI Report: *(Add your link here)*  
+- 🔗 Power BI Report: *(https://app.powerbi.com/home?experience=power-bi)*  
 
 ---
 
